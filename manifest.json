@@ -5,7 +5,8 @@
   "description": "一键解锁网页限制，让您可以自由复制内容",
   "permissions": [
     "activeTab",
-    "storage"
+    "storage",
+    "tabs"
   ],
   "background": {
     "service_worker": "background.js"
